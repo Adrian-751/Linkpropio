@@ -84,19 +84,19 @@ body {
             }
 
             &.linkedin:hover {
-                background: #0e76a8;
+                background: #0a66c2;
             }
 
-            &.x:hover {
-                background: #14171a;
+            &.github:hover {
+                background: #666;
             }
 
             &.facebook:hover {
-                background: #1877f2;
+                background: #3b5998;
             }
 
             &.instagram:hover {
-                background: #b135c1;
+                background: #c13584;
             }
         }
 
